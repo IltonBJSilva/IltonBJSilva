@@ -66,5 +66,8 @@ No time, contribuo além do código: discuto decisões de arquitetura, uso o cod
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/IltonBJSilva/IltonBJSilva/output/github-contribution-grid-snake.svg" alt="Cobrinha das contribuições" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/IltonBJSilva/IltonBJSilva/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/IltonBJSilva/IltonBJSilva/output/github-contribution-grid-snake.svg" alt="Cobrinha das contribuições" />
+  </picture>
 </p>
